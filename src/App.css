@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f3f4f6;
+}
+
+.container {
+  width: 90%;
+  max-width: 500px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,.15);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.balance-card {
+  background: #4CAF50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.income,
+.expense {
+  width: 48%;
+  text-align: center;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.income {
+  background: #d4edda;
+}
+
+.expense {
+  background: #f8d7da;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input,
+select {
+  margin: 10px 0;
+  padding: 12px;
+  font-size: 16px;
+}
+
+button {
+  padding: 12px;
+  background: #2196F3;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #1976D2;
+}
+
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7f7f7;
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.delete {
+  background: crimson;
+}
+
+.delete:hover {
+  background: darkred;
+}
+
+@media (max-width:600px) {
+  .summary {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .income,
+  .expense {
+    width: 100%;
+  }
+
+  .transaction {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .delete {
+    width: 100%;
+  }
+}
